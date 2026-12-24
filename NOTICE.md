@@ -86,6 +86,8 @@ These files are from myNBT-iD4-Apps by Kamil Bugla (Kammelleon) and its further 
   (`docs/images/tuning-health.png`)
 - the Fault memory app (`apps/fault-codes/`) and its preview (`docs/images/fault-codes.png`)
 - the xDrive app (`apps/xdrive/`) and its preview (`docs/images/xdrive.png`)
+- the DPF Monitor and NBT Motor apps (`apps/dpf-monitor/`, `apps/nbt-motor/`), derived from the parts above, their
+  previews, `platform/diesel/` and `tools/build/diesel_app.py`
 - the code every page app shares: `platform/idrive/` (iDrive framework declarations, startup guard, page log)
   and `tools/build/idrive_page.py`
 - the code the Sport pages share: `platform/sport-page/` (page lifecycle, CDS plumbing, image sets, panel

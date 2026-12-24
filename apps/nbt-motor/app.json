@@ -1,0 +1,15 @@
+{
+  "name": "NBT Motor",
+  "description": "Nine live diesel readings on one page: engine speed, boost, temperatures, rail and filter pressure, fuel, battery.",
+  "image": "docs/images/nbt-motor.png",
+  "order": 12,
+  "license": "GPL-3.0-only",
+  "installer": "installer/descriptor.js",
+  "authors": [
+    {
+      "name": "pracarosslan-ship-it",
+      "github": "pracarosslan-ship-it"
+    }
+  ],
+  "project": "https://github.com/Kammelleon/myNBT-iD4-Apps"
+}

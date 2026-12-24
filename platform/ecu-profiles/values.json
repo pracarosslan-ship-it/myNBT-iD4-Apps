@@ -17,6 +17,10 @@
     "battery_voltage": { "ecu": "12", "unit": "v", "match": [{ "info": "^Batteriespannung vo[nm] IBS" }] },
     "battery_temp": { "ecu": "12", "unit": "c", "match": [{ "info": "^Batterietemperatur vom IBS" }] },
     "parking_time": { "ecu": "12", "unit": "s", "match": [{ "result": "STAT_ZEIT_MOTOR_STEHT_WERT" }] },
-    "gearbox_oil": { "ecu": "18", "unit": "c", "match": [{ "result": "STAT_GETRIEBEOELTMEPERATUR_WERT" }] }
+    "gearbox_oil": { "ecu": "18", "unit": "c", "match": [{ "result": "STAT_GETRIEBEOELTMEPERATUR_WERT" }] },
+    "rail_bar": { "ecu": "12", "unit": "bar", "match": [{ "result": "STAT_RAILDRUCK_WERT" }] },
+    "dpf_pressure": { "ecu": "12", "unit": "hpa", "match": [{ "result": "STAT_DIFFERENZDRUCK_UEBER_PARTIKELFILTER_WERT" }] },
+    "dpf_temperature": { "ecu": "12", "unit": "c", "match": [{ "result": "STAT_ABGASTEMPERATUR_VOR_PARTIKELFILTER_1_WERT" }] },
+    "dpf_request": { "ecu": "12", "match": [{ "result": "STAT_PFltRgn_numRgn_WERT" }, { "result": "STAT_PFLTRGN_NUMRGN_WERT" }] }
   }
 }

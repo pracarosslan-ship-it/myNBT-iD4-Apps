@@ -1,0 +1,15 @@
+{
+  "name": "DPF Monitor",
+  "description": "Diesel particulate filter: soot, ash, load, pressure, temperature and regenerations.",
+  "image": "docs/images/dpf-monitor.png",
+  "order": 11,
+  "license": "GPL-3.0-only",
+  "installer": "installer/descriptor.js",
+  "authors": [
+    {
+      "name": "pracarosslan-ship-it",
+      "github": "pracarosslan-ship-it"
+    }
+  ],
+  "project": "https://github.com/Kammelleon/myNBT-iD4-Apps"
+}

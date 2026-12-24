@@ -73,7 +73,9 @@
       "docs/images/tuning-health-bars.png",
       "docs/images/tuning-health-classic.png",
       "docs/images/fault-codes.png",
-      "docs/images/xdrive.png"
+      "docs/images/xdrive.png",
+      "docs/images/dpf-monitor.png",
+      "docs/images/nbt-motor.png"
     ],
     "extraResources": [
       { "from": "build/payload", "to": "payload" },

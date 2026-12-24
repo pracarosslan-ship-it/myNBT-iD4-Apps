@@ -152,4 +152,8 @@ g++ -std=c++11 $F -I"$ROOT/platform/most-dsi" -pthread -include xdrive_ram_files
     "$S/tunnel.cpp" "$S/tunnel_events.cpp" "$S/exchange.cpp" "$ROOT/platform/most-dsi/most/client.cpp" -o test_operation
 run test_operation > operation.log 2>&1 || { cat operation.log; exit 1; }
 tail -1 operation.log
+for t in dpf-monitor/page/test_monitor_host nbt-motor/page/test_motor_host; do
+    g++ -std=c++11 $F -pthread "$ROOT/apps/$t.cpp" "$ROOT/apps/${t%%/*}/reader/files.cpp" -o diesel_test
+    run diesel_test
+done
 echo "all host tests passed"
